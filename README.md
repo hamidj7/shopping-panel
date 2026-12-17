@@ -51,8 +51,7 @@ npm run dev
 ```
 
 ## Screenshots
-
-![صفحه محصولات فروشگاه](screenshot/productPage.png)
+![صفحه محصولات فروشگاه](frontend/screenshot/productPage.png)
 
 
 ## Author
