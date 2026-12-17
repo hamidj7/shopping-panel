@@ -1,0 +1,63 @@
+.comments-table {
+  width: 100%;
+  background-color: var(--white);
+  border-radius: 10px;
+  -webkit-border-radius: 10px;
+  -moz-border-radius: 10px;
+  -ms-border-radius: 10px;
+  -o-border-radius: 10px;
+}
+.comments-table-heading-tr {
+  text-align: center;
+}
+.comments-table-body-tr {
+  text-align: center;
+  border-bottom: 3px solid var(--primary-color-blue);
+}
+.comments-table-body-tr td {
+  vertical-align: middle;
+  padding: 20px 10px;
+  font-size: 1.1rem;
+}
+.comments-table-gropu-btn button {
+  margin: 5px 0px;
+  padding: 6px 12px;
+  font-size: 1rem;
+  border-radius: 10px;
+  -webkit-border-radius: 10px;
+  -moz-border-radius: 10px;
+  -ms-border-radius: 10px;
+  -o-border-radius: 10px;
+  color: var(--white);
+  background-color: var(--primary-color-blue);
+  border: none;
+  cursor: pointer;
+  margin-left: 5px;
+}
+
+/* Start Edit Modal Childs Style */
+.edit-users-form-group {
+  margin-top: 15px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  background-color: #f4f4f4;
+  border-radius: 10px;
+  -webkit-border-radius: 10px;
+  -moz-border-radius: 10px;
+  -ms-border-radius: 10px;
+  -o-border-radius: 10px;
+}
+.edit-users-form-group span {
+  color: var(--primary-color-blue);
+  font-size: 1.3rem;
+}
+
+.edit-users-input {
+  border: none;
+  outline: none;
+  background-color: unset;
+  font-size: 1.1rem;
+  padding: 8px 10px;
+}

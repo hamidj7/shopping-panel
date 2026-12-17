@@ -1,0 +1,65 @@
+.products-table {
+  width: 100%;
+  background-color: var(--white);
+  border-radius: 10px;
+  -webkit-border-radius: 10px;
+  -moz-border-radius: 10px;
+  -ms-border-radius: 10px;
+  -o-border-radius: 10px;
+}
+.products-table-heading-tr {
+  text-align: center;
+}
+.product-table-body-tr {
+  text-align: center;
+  border-bottom: 3px solid var(--primary-color-blue);
+}
+.product-table-body-tr td {
+  vertical-align: middle;
+}
+
+.products-table-img {
+  width: 100px;
+}
+
+.products-table-btn {
+  padding: 6px 12px;
+  font-size: 1rem;
+  border-radius: 10px;
+  -webkit-border-radius: 10px;
+  -moz-border-radius: 10px;
+  -ms-border-radius: 10px;
+  -o-border-radius: 10px;
+  color: var(--white);
+  background-color: var(--primary-color-blue);
+  border: none;
+  cursor: pointer;
+  margin-left: 5px;
+}
+
+/* Start Edit Modal Childs Style */
+
+.edit-products-form-group {
+  margin-top: 15px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  background-color: #f4f4f4;
+  border-radius:10px ;
+  -webkit-border-radius:10px ;
+  -moz-border-radius:10px ;
+  -ms-border-radius:10px ;
+  -o-border-radius:10px ;
+}
+.edit-products-form-group span{
+color: var(--primary-color-blue);
+font-size: 1.3rem;
+}
+.edit-products-input {
+  border: none;
+  outline: none;
+  background-color: unset;
+  font-size: 1.1rem;
+  padding: 8px 10px;
+}

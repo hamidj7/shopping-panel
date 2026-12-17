@@ -1,0 +1,13 @@
+.cms-empty-err{
+ font-size: 2rem;
+ background-color: #ff4f4f;
+ color: var(--white);
+ margin-top: 20px;
+ padding: 20px;
+ text-align: center;
+ border-radius:10px ;
+ -webkit-border-radius:10px ;
+ -moz-border-radius:10px ;
+ -ms-border-radius:10px ;
+ -o-border-radius:10px ;
+}

@@ -1,0 +1,63 @@
+.modal-parent {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  -webkit-transform: translate(-50%, -50%);
+  -moz-transform: translate(-50%, -50%);
+  -ms-transform: translate(-50%, -50%);
+  -o-transform: translate(-50%, -50%);
+  background-color: rgba(0, 0, 0, 0.5);
+  width: 100%;
+  height: 100vh;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  visibility: hidden;
+  transition: all 0.5 ease-in-out;
+  -webkit-transition: all 0.5 ease-in-out;
+  -moz-transition: all 0.5 ease-in-out;
+  -ms-transition: all 0.5 ease-in-out;
+  -o-transition: all 0.5 ease-in-out;
+}
+.modal-parent.active {
+  opacity: 1;
+  visibility: visible;
+}
+.delete-modal {
+  padding: 50px;
+  text-align: center;
+  box-shadow: 1px 1px 8px 5px black;
+  background-color: rgba(0, 0, 0, 0.8);
+  color: var(--white);
+}
+.delete-modal h1 {
+  font-size: 2rem;
+}
+.delete-modal-btns {
+  display: flex;
+  margin-top: 20px;
+}
+.delete-modal-btns button {
+  margin: 0px 20px;
+}
+.delete-btn {
+  width: 100%;
+  border: none;
+  font-size: 1.3rem;
+  color: var(--white);
+  padding: 15px 0px;
+  border-radius: 10px;
+  -webkit-border-radius: 10px;
+  -moz-border-radius: 10px;
+  -ms-border-radius: 10px;
+  -o-border-radius: 10px;
+}
+.delete-modal-accept-btn {
+  background: var(--primary-color-blue);
+}
+.delete-modal-reject-btn {
+  background-color: #ff4f4f;
+}
